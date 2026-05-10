@@ -1,0 +1,480 @@
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "tran.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "d:/p1s_2023/modele_a1_lib/1n4148.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bc807-25.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bc817-25.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bc846b.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bc856b.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bzx84c2v7.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bzx84c5v1.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bzx84c5v6.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bzx84c6v2.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bzx84c6v8.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bzx84c8v2.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/bzx84c10.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/irfr120npbf.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/mjd31cg.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/mjd32cg.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/mmbfj177lt1g.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/mmbfj309lt1g.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/opto.lib" 
+.LIB "d:/p1s_2023/modele_a1_lib/smls14bet.lib" 
+* From [PSPICE NETLIST] section of C:\Users\seby_\AppData\Roaming\SPB_16.6\cdssetup\OrCAD_PSpice/16.6.0/PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 10m 0 1u 
+.TEMP 0 25 70
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source CEF2
+Q_Q29         VEE N166482 N166380 QBC856B 
+R_R18         N167380 0  100 TC=0,0 
+Q_Q25         N166826 N167262 N166622 QBC846B 
+Q_Q23         N166660 N166660 N166536 QBC846B 
+Q_Q10         N166482 N166660 N166978 QBC846B 
+C_C1         N166482 N166826  470p  TC=0,0 
+Q_Q17         N166830 N166830 N166866 QBC856B 
+R_R29         N166422 0  10 TC=0,0 
+R_R16         VEE N1667441  51 TC=0,0 
+R_R30         N167480 VCC  51 TC=0,0 
+D_D3         VCC N167366 SMLS14BET 
+R_R8         VEE N166978  51 TC=0,0 
+Q_Q28         VCC N166482 N166380 QBC846B 
+D_D4         N167380 VEE SMLS14BET 
+R_R7         N166866 VCC  100 TC=0,0 
+V_V2         0 VEE 10
+Q_Q27         N166482 N166826 N167480 QBC856B 
+R_R25         VEE N166536  51 TC=0,0 
+R_R1         0 N166316  1k TC=0,0 
+V_V3         N167262 0  AC 0
++SIN 0 600m 1k 0 0 0
+R_R2         N166380 N166316  9.1k TC=0,0 
+V_V1         VCC 0 10
+R_R28         N166380 N166422  51 TC=0,0 
+R_R6         N166838 VCC  100 TC=0,0 
+X_P1         N166622 N166616 N166628 POT PARAMS: SET=0.5 VALUE=100
+Q_Q26         N166830 N166316 N166628 QBC846B 
+R_R17         N167366 0  100 TC=0,0 
+Q_Q15         N166616 N166660 N1667441 QBC846B 
+Q_Q18         N166826 N166830 N166838 QBC856B 
+R_R5         N166660 0  1k TC=0,0 
+
+**** RESUMING tran.cir ****
+.END
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               SMLS14BET       
+          IS  405.890000E-24 
+           N    2.4475       
+         IKF     .98529      
+          RS   15.483        
+         CJO   38.500000E-12 
+          VJ     .87273      
+           M     .20189      
+          EG    2.638        
+
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QBC846B         QBC856B         
+               NPN             PNP             
+       LEVEL    1               1            
+          IS   18.220000E-15   20.140000E-15 
+          BF  324.4           315.3          
+          NF     .9932           .9974       
+         VAF   82              39.15         
+         IKF     .109            .079        
+         ISE  289.400000E-18    6.578000E-15 
+          NE    1.4             1.45         
+          BR    8.29            8.68         
+          NR     .9931           .9952       
+         VAR   17.9             9.5          
+         IKR     .09             .09         
+         ISC    9.982000E-12   16.330000E-15 
+          NC    1.763           1.15         
+         ISS    0               0            
+          RB   10              10            
+         RBM    5               5.000000E-06 
+         IRB    5.000000E-06    5.000000E-06 
+          RE     .649            .663        
+          RC     .7014           .718        
+         CJE   12.440000E-12   11.350000E-12 
+         VJE     .7579           .7071       
+         MJE     .3656           .3808       
+         CJC    3.347000E-12    6.395000E-12 
+         VJC     .5463           .4951       
+         MJC     .391            .44         
+        XCJC     .6193           .6288       
+         CJS    0               0            
+         VJS     .75             .75         
+         MJS     .333            .333        
+          FC     .979            .9059       
+          TF  490.800000E-12  654.600000E-12 
+         XTF    9.51            5.387        
+         VTF    2.927           6.245        
+         ITF     .3131           .2108       
+          TR   90.000000E-09   55.000000E-09 
+          KF    0               0            
+          AF    1               1            
+          CN    2.42            2.2          
+           D     .87             .52         
+
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     TEMPERATURE-ADJUSTED VALUES      TEMPERATURE =    0.000 DEG C
+
+
+******************************************************************************
+
+
+
+
+ **** DIODE MODEL PARAMETERS
+
+                  SMLS14BET   
+
+         IS        5.879E-24  
+         VJ        9.082E-01  
+        CJO        3.810E-11  
+         RS        1.548E+01  
+        IKF        9.853E-01  
+         BV                   
+
+
+ **** BJT MODEL PARAMETERS
+
+                   QBC856B        QBC846B    
+
+         BF        3.153E+02      3.244E+02  
+        ISE        2.903E-16      1.142E-17  
+        VJE        7.574E-01      8.037E-01  
+        CJE        1.100E-11      1.212E-11  
+         RE        6.630E-01      6.490E-01  
+         RB        1.000E+01      1.000E+01  
+         BR        8.680E+00      8.290E+00  
+        ISC        3.193E-16      7.666E-13  
+        VJC        5.645E-01      6.111E-01  
+        CJC        5.970E-12      3.178E-12  
+         RC        7.180E-01      7.014E-01  
+        RBM        5.000E-06      5.000E+00  
+         IS        2.182E-16      1.974E-16  
+        ISS        0.000E+00      0.000E+00  
+        VJS        7.965E-01      7.965E-01  
+        CJS        0.000E+00      0.000E+00  
+      GAMMA        1.000E-11      1.000E-11  
+        RCO        0.000E+00      0.000E+00  
+         VO        1.000E+01      1.000E+01  
+
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =    0.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  VCC)   10.0000  (  VEE)  -10.0000  (N166316) 241.6E-06                       
+
+(N166380)     .1220                   (N166422)     .0200                       
+
+(N166482)     .8223                   (N166536)   -9.5535                       
+
+(N166616)    -.9398                   (N166622)    -.7206                       
+
+(N166628)    -.7204                   (N166660)   -8.8102                       
+
+(N166826)    8.8096                   (N166830)    8.8391                       
+
+(N166838)    9.5641                   (N166866)    9.5641                       
+
+(N166978)   -9.5507                   (N167262)    0.0000                       
+
+(N167366)    6.1287                   (N167380)   -6.1287                       
+
+(N167480)    9.5504                   (N1667441)   -9.5512                  
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V2        -8.765E-02
+    V_V3        -1.313E-05
+    V_V1        -8.083E-02
+
+    TOTAL POWER DISSIPATION   1.68E+00  WATTS
+
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     TEMPERATURE-ADJUSTED VALUES      TEMPERATURE =   25.000 DEG C
+
+
+******************************************************************************
+
+
+
+
+ **** DIODE MODEL PARAMETERS
+
+                  SMLS14BET                  
+
+         IS        3.044E-22  
+         VJ        8.754E-01  
+        CJO        3.847E-11  
+         RS        1.548E+01  
+        IKF        9.853E-01  
+         BV                   
+
+
+ **** BJT MODEL PARAMETERS
+
+                   QBC856B        QBC846B    
+
+         BF        3.153E+02      3.244E+02  
+        ISE        5.319E-15      2.323E-16  
+        VJE        7.109E-01      7.613E-01  
+        CJE        1.132E-11      1.242E-11  
+         RE        6.630E-01      6.490E-01  
+         RB        1.000E+01      1.000E+01  
+         BR        8.680E+00      8.290E+00  
+        ISC        1.249E-14      8.382E-12  
+        VJC        5.003E-01      5.511E-01  
+        CJC        6.363E-12      3.334E-12  
+         RC        7.180E-01      7.014E-01  
+        RBM        5.000E-06      5.000E+00  
+         IS        1.480E-14      1.339E-14  
+        ISS        0.000E+00      0.000E+00  
+        VJS        7.535E-01      7.535E-01  
+        CJS        0.000E+00      0.000E+00  
+      GAMMA        1.000E-11      1.000E-11  
+        RCO        0.000E+00      0.000E+00  
+         VO        1.000E+01      1.000E+01  
+
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   25.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  VCC)   10.0000  (  VEE)  -10.0000  (N166316) 242.9E-06                       
+
+(N166380)     .1223                   (N166422)     .0200                       
+
+(N166482)     .7789                   (N166536)   -9.5515                       
+
+(N166616)    -.8990                   (N166622)    -.6788                       
+
+(N166628)    -.6786                   (N166660)   -8.8483                       
+
+(N166826)    8.8483                   (N166830)    8.8789                       
+
+(N166838)    9.5620                   (N166866)    9.5620                       
+
+(N166978)   -9.5486                   (N167262)    0.0000                       
+
+(N167366)    6.1121                   (N167380)   -6.1121                       
+
+(N167480)    9.5482                   (N1667441)   -9.5491                  
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V2        -8.761E-02
+    V_V3        -1.316E-05
+    V_V1        -8.075E-02
+
+    TOTAL POWER DISSIPATION   1.68E+00  WATTS
+
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     TEMPERATURE-ADJUSTED VALUES      TEMPERATURE =   70.000 DEG C
+
+
+******************************************************************************
+
+
+
+
+ **** DIODE MODEL PARAMETERS
+
+                  SMLS14BET                  
+
+         IS        8.863E-20  
+         VJ        8.141E-01  
+        CJO        3.916E-11  
+         RS        1.548E+01  
+        IKF        9.853E-01  
+         BV                   
+
+
+ **** BJT MODEL PARAMETERS
+
+                   QBC856B        QBC846B    
+
+         BF        3.153E+02      3.244E+02  
+        ISE        3.541E-13      1.796E-14  
+        VJE        6.247E-01      6.828E-01  
+        CJE        1.193E-11      1.297E-11  
+         RE        6.630E-01      6.490E-01  
+         RB        1.000E+01      1.000E+01  
+         BR        8.680E+00      8.290E+00  
+        ISC        2.487E-12      2.648E-10  
+        VJC        3.824E-01      4.409E-01  
+        CJC        7.084E-12      3.622E-12  
+         RC        7.180E-01      7.014E-01  
+        RBM        5.000E-06      5.000E+00  
+         IS        6.517E-12      5.896E-12  
+        ISS        0.000E+00      0.000E+00  
+        VJS        6.738E-01      6.738E-01  
+        CJS        0.000E+00      0.000E+00  
+      GAMMA        1.000E-11      1.000E-11  
+        RCO        0.000E+00      0.000E+00  
+         VO        1.000E+01      1.000E+01  
+
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   70.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  VCC)   10.0000  (  VEE)  -10.0000  (N166316) 244.9E-06                       
+
+(N166380)     .1228                   (N166422)     .0201                       
+
+(N166482)     .6995                   (N166536)   -9.5480                       
+
+(N166616)    -.8243                   (N166622)    -.6021                       
+
+(N166628)    -.6019                   (N166660)   -8.9181                       
+
+(N166826)    8.9191                   (N166830)    8.9519                       
+
+(N166838)    9.5581                   (N166866)    9.5582                       
+
+(N166978)   -9.5446                   (N167262)    0.0000                       
+
+(N167366)    6.0835                   (N167380)   -6.0835                       
+
+(N167480)    9.5443                   (N1667441)   -9.5451                  
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V2        -8.755E-02
+    V_V3        -1.322E-05
+    V_V1        -8.063E-02
+
+    TOTAL POWER DISSIPATION   1.68E+00  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 11/10/24 22:48:51 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-tran"  [ D:\P1s_2024\AAf_DE REPARAT\cef2-PSpiceFiles\SCHEMATIC1\tran.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        1.81
+

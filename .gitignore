@@ -1,0 +1,19 @@
+# OrCAD / PSpice lock files (created while project is open)
+*.DSNlck
+*.opj.lock
+*.lock
+
+# OrCAD backup files
+*.DBK
+*.dbk
+
+# Editor/IDE local settings
+.vscode/
+.idea/
+.claude/
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
